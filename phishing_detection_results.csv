@@ -1,0 +1,5 @@
+URL,Length,Contains_@,Dots,Uses_HTTPS,Result
+https://www.google.com,22,False,2,True,Safe
+http://secure-login-go0gle.com,30,False,1,False,Suspicious
+https://bankofamerica-login.net,31,False,1,True,Safe
+https://www.amazon.in,21,False,2,True,Safe
